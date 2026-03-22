@@ -1,0 +1,34 @@
+name: family_finance
+description: မိသားစု ဘဏ္ဍာရေး — Family Finance (Clean Architecture, Isar, Riverpod, local-first).
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_hooks: ^0.21.3
+  flutter_riverpod: ^2.6.1
+  hooks_riverpod: ^2.6.1
+  isar: ^3.1.0+1
+  isar_flutter_libs: ^3.1.0+1
+  path: ^1.9.1
+  path_provider: ^2.1.5
+  fl_chart: ^0.70.2
+  intl: ^0.20.2
+  share_plus: ^10.1.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  # Pinned with [isar_generator] (requires analyzer <6). UI uses manual Riverpod providers;
+  # @riverpod codegen can be added later when upgrading Isar or using dependency_overrides.
+  build_runner: 2.4.13
+  isar_generator: ^3.1.0+1
+
+flutter:
+  uses-material-design: true
